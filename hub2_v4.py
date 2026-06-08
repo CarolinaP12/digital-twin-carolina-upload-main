@@ -95,21 +95,19 @@ def get_release_position(color):
         return YELLOW_RELEASE_POSITION
 
 
-def log_event(case_id, event, color="-"):
+def log_event(case_id, event):
 
     """
 
     Event log:
 
-    time_ms, case_id, event, color
+    time_ms, case_id, event
 
     """
 
-    if color != "-":
+    
 
-        event = f"{event}_{color}"
-
-    print(f"{watch.time()},{case_id},{event},{color}")
+    print(f"{watch.time()},{case_id},{event}")
 
 
 def wait_until_color_leaves(max_wait=3000):
@@ -153,7 +151,7 @@ def robot_pickup_program(case_id, detected_color, detected_color_text):
 
     # Release brick
     GRAP_MOTOR.run_target(100, 0, wait=True)
-    log_event(case_id, "Second Arm - End_" + color_to_text(detected_color), color_to_text(detected_color))
+    log_event(case_id, "Second Arm - End_", color_to_text(detected_color))
 
     wait(1000)
 
@@ -227,8 +225,8 @@ while True:
 
             detected_color_text = color_to_text(detected)
 
-            log_event(current_case_id, "Conveyor Belt - End", detected_color_text)
-            log_event(current_case_id, "Second Arm - Start"+ detected_color_text, detected_color_text)
+            log_event(current_case_id, "Conveyor Belt - End")
+            log_event(current_case_id, "Second Arm - Start", detected_color_text)
 
 
             # Conveyor continues running for an adjustable time after detection

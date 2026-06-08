@@ -38,21 +38,18 @@ def color_to_text(color):
         return "UNKNOWN"
 
 
-def log_event(case_id, event, color="-"):
+def log_event(case_id, event):
 
     """
 
     Event log:
 
-    time_ms, case_id, event, color
+    time_ms, case_id, event
 
     """
 
-    if color != "-":
 
-        event = f"{event}_{color}"
-
-    print(f"{watch.time()},{case_id},{event},{color}")
+    print(f"{watch.time()},{case_id},{event}")
 
 
 def wait_until_color_leaves():
@@ -71,12 +68,12 @@ def robot_arm_program(case_id, detected_color):
     
 
     Grabber.run_until_stalled(-100, then=Stop.HOLD, duty_limit=70)
-    log_event(case_id, "Arrive - End", color_to_text(detected_color))
-    log_event(case_id, "Brick grabbed by first arm - Start ", color_to_text(detected_color))
+    log_event(case_id, "Arrive - End")
+    log_event(case_id, "Brick grabbed by first arm - Start ")
 
     arm.run_target(100, 145, then=Stop.HOLD, wait=True)
-    log_event(case_id, "Brick grabbed by first arm - End", color_to_text(detected_color))
-    log_event(case_id, "Conveyer Belt - Start", color_to_text(detected_color))
+    log_event(case_id, "Brick grabbed by first arm - End")
+    log_event(case_id, "Conveyer Belt - Start")
 
     wait(500)
 
@@ -84,10 +81,9 @@ def robot_arm_program(case_id, detected_color):
    
 
     arm.run_target(100, 0, then=Stop.HOLD, wait=True)
-    # log_event(case_id, "Arm returned home", color_to_text(detected_color))
+
 
     Grabber.run_target(100, 0, then=Stop.HOLD, wait=True)
-    # log_event(case_id, "Grabber reset", color_to_text(detected_color))
 
 
 # Initial position
@@ -104,7 +100,7 @@ while True:
 
         current_case_id = case_id
 
-        log_event(current_case_id, "Arrive - Start", color_to_text(detected))
+        log_event(current_case_id, "Arrive - Start")
 
         # Run robot arm program first
         robot_arm_program(current_case_id, detected)

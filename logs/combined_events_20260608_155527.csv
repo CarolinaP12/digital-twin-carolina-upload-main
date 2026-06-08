@@ -1,0 +1,49 @@
+time_ms,case_id,event,color
+7450,0,Arrive - Start,-
+8989,0,Arrive - End,-
+8989,0,Brick grabbed by first arm - Start ,-
+10519,0,Brick grabbed by first arm - End,-
+10519,0,Conveyer Belt - Start,-
+12802,0,Conveyor Belt - End,-
+12803,0,Second Arm - Start_BLUE,BLUE
+19871,0,Second Arm - End__BLUE,BLUE
+28041,1,Arrive - Start,-
+29609,1,Arrive - End,-
+29609,1,Brick grabbed by first arm - Start ,-
+31129,1,Brick grabbed by first arm - End,-
+31129,1,Conveyer Belt - Start,-
+34156,1,Conveyor Belt - End,-
+34157,1,Second Arm - Start_RED,RED
+41991,1,Second Arm - End__RED,RED
+51020,2,Arrive - Start,-
+52599,2,Arrive - End,-
+52599,2,Brick grabbed by first arm - Start ,-
+54144,2,Brick grabbed by first arm - End,-
+54144,2,Conveyer Belt - Start,-
+58358,2,Conveyor Belt - End,-
+58360,2,Second Arm - Start_YELLOW,YELLOW
+67011,2,Second Arm - End__YELLOW,YELLOW
+75806,3,Arrive - Start,-
+77394,3,Arrive - End,-
+77394,3,Brick grabbed by first arm - Start ,-
+78944,3,Brick grabbed by first arm - End,-
+78944,3,Conveyer Belt - Start,-
+85203,3,Conveyor Belt - End,-
+85204,3,Second Arm - Start_BLUE,BLUE
+92190,3,Second Arm - End__BLUE,BLUE
+99887,4,Arrive - Start,-
+101414,4,Arrive - End,-
+101414,4,Brick grabbed by first arm - Start ,-
+102963,4,Brick grabbed by first arm - End,-
+102964,4,Conveyer Belt - Start,-
+104746,4,Conveyor Belt - End,-
+104747,4,Second Arm - Start_RED,RED
+112591,4,Second Arm - End__RED,RED
+120640,5,Arrive - Start,-
+122199,5,Arrive - End,-
+122199,5,Brick grabbed by first arm - Start ,-
+123759,5,Brick grabbed by first arm - End,-
+123759,5,Conveyer Belt - Start,-
+126426,5,Conveyor Belt - End,-
+126427,5,Second Arm - Start_YELLOW,YELLOW
+134926,5,Second Arm - End__YELLOW,YELLOW
