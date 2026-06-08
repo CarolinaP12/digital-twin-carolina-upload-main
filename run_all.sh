@@ -1,7 +1,6 @@
 #!/bin/bash
 # run_all.sh
-# Verbindet zu beiden Hubs gleichzeitig, führt die Skripte aus 
-# und speichert den gemeinsamen Output in EINER CSV-Datei.
+
 
 mkdir -p logs
 
@@ -24,18 +23,20 @@ python3 -m pybricksdev run -n "fourtwins1" ble ping.py
 
 echo "Pings successful. Starting the main programs for logging..."
 
-# Nutzen wir PYTHONUNBUFFERED=1, damit die Ausgaben sofort (live) ins Log fließen
 export PYTHONUNBUFFERED=1
 
-# Startet Hub 1 und HÄNGT den Output an die gemeinsame Datei an (tee -a)
-python3 -m pybricksdev run -n "G2_CB" ble HUB1.py | tee -a "$LOG" &
+python3 -m pybricksdev run -n "G2_CB" ble HUB1.py \
+| awk '/^[0-9]+,/' \
+| tee -a "$LOG" &
+
 PID1=$!
 
-# Kurze Pause, damit die erste Bluetooth-Verbindung steht
 sleep 2
 
-# Startet Hub 2 und HÄNGT den Output an die gemeinsame Datei an (tee -a)
-python3 -m pybricksdev run -n "fourtwins1" ble hub2_v4.py | tee -a "$LOG" &
+python3 -m pybricksdev run -n "fourtwins1" ble hub2_v4.py \ 
+| awk '/^[0-9]+,/' \
+| tee -a "$LOG" &
+
 PID2=$!
 
 echo "Both Hubs started! Output is written to the file and displayed in the terminal."

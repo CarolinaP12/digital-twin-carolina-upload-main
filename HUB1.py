@@ -39,11 +39,20 @@ def color_to_text(color):
 
 
 def log_event(case_id, event, color="-"):
+
     """
+
     Event log:
+
     time_ms, case_id, event, color
+
     """
-    print(str(watch.time()) + "," + str(case_id) + "," + event + "," + str(color))
+
+    if color != "-":
+
+        event = f"{event}_{color}"
+
+    print(f"{watch.time()},{case_id},{event},{color}")
 
 
 def wait_until_color_leaves():
@@ -59,18 +68,20 @@ def robot_arm_program(case_id, detected_color):
     moving brick to conveyer
     """
     wait(1000) #wait til brick slide down
-    # log_event(case_id, "Robot arm starts", color_to_text(detected_color))
+    
 
     Grabber.run_until_stalled(-100, then=Stop.HOLD, duty_limit=70)
-    log_event(case_id, "Brick grabbed by first arm", color_to_text(detected_color))
+    log_event(case_id, "Arrive - End", color_to_text(detected_color))
+    log_event(case_id, "Brick grabbed by first arm - Start ", color_to_text(detected_color))
 
     arm.run_target(100, 145, then=Stop.HOLD, wait=True)
-    # log_event(case_id, "Arm moved to conveyor belt", color_to_text(detected_color))
+    log_event(case_id, "Brick grabbed by first arm - End", color_to_text(detected_color))
+    log_event(case_id, "Conveyer Belt - Start", color_to_text(detected_color))
 
     wait(500)
 
     Grabber.run_target(100, 10, then=Stop.HOLD, wait=True)
-    # log_event(case_id, "Brick released", color_to_text(detected_color))
+   
 
     arm.run_target(100, 0, then=Stop.HOLD, wait=True)
     # log_event(case_id, "Arm returned home", color_to_text(detected_color))
@@ -93,14 +104,14 @@ while True:
 
         current_case_id = case_id
 
-        log_event(current_case_id, "Brick detected by first sensor", color_to_text(detected))
+        log_event(current_case_id, "Arrive - Start", color_to_text(detected))
 
         # Run robot arm program first
         robot_arm_program(current_case_id, detected)
 
         # After the arm has returned home, send case ID to Hub2
         hub.ble.broadcast(current_case_id)
-        # log_event(current_case_id, "Case ID sent to Hub2", color_to_text(detected))
+        
 
         # Wait until this brick leaves the sensor area
         wait_until_color_leaves()

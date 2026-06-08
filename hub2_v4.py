@@ -24,7 +24,7 @@ GRAP_MOTOR = Motor(Port.A)   # Gripper: minus = release
 # =====================================================
 
 # Conveyor normal running speed
-NORMAL_SPEED = -100
+NORMAL_SPEED = -80
 
 # After receiving Hub1 signal, conveyor runs first before color detection starts
 START_IGNORE_TIME = 1000     # ms
@@ -96,7 +96,20 @@ def get_release_position(color):
 
 
 def log_event(case_id, event, color="-"):
-    print(str(watch.time()) + "," + str(case_id) + "," + event + "," + str(color))
+
+    """
+
+    Event log:
+
+    time_ms, case_id, event, color
+
+    """
+
+    if color != "-":
+
+        event = f"{event}_{color}"
+
+    print(f"{watch.time()},{case_id},{event},{color}")
 
 
 def wait_until_color_leaves(max_wait=3000):
@@ -112,11 +125,11 @@ def robot_pickup_program(case_id, detected_color, detected_color_text):
     Only the release position depends on the detected color.
     """
 
-    # log_event(case_id, "Robot pickup started", detected_color_text)
+
 
     # Select release position according to color
     release_position = get_release_position(detected_color)
-    # log_event(case_id, "Release position selected: " + str(release_position), detected_color_text)
+   
 
     # Keep original calibration
     SPIN_MOTOR.reset_angle(angle=0)
@@ -140,8 +153,8 @@ def robot_pickup_program(case_id, detected_color, detected_color_text):
 
     # Release brick
     GRAP_MOTOR.run_target(100, 0, wait=True)
-    log_event(case_id, "Brick released by second arm", detected_color_text)
-    
+    log_event(case_id, "Second Arm - End_" + color_to_text(detected_color), color_to_text(detected_color))
+
     wait(1000)
 
     # Rotate back to 35
@@ -155,15 +168,12 @@ def robot_pickup_program(case_id, detected_color, detected_color_text):
     wait(400)
     # Rotate back to
     SPIN_MOTOR.run_target(50, 0, wait=True)
-    # log_event(case_id, "Arm rotated back to 0", detected_color_text)
+    
     
     # Keep original spin motor re-calibration
     ARM_MOTOR.run_until_stalled(30, then=Stop.BRAKE, duty_limit=20)
     SPIN_MOTOR.run_until_stalled(50, then=Stop.BRAKE, duty_limit=50)
 
-    # log_event(case_id, "Arm returned home", detected_color_text)
-
-    # log_event(case_id, "Robot pickup finished", detected_color_text)
 
 
 hub.light.on(Color.ORANGE)
@@ -185,8 +195,7 @@ while True:
         current_case_id = received_case_id
         last_case_id = received_case_id
 
-        # print("Hub2 received case ID:", current_case_id)
-        # log_event(current_case_id, "Case ID received from Hub1")
+       
 
         # Start conveyor
         motor_b.run(NORMAL_SPEED)
@@ -218,22 +227,23 @@ while True:
 
             detected_color_text = color_to_text(detected)
 
-            log_event(current_case_id, "Brick detected by second sensor", detected_color_text)
+            log_event(current_case_id, "Conveyor Belt - End", detected_color_text)
+            log_event(current_case_id, "Second Arm - Start"+ detected_color_text, detected_color_text)
+
 
             # Conveyor continues running for an adjustable time after detection
             wait(RUN_AFTER_DETECTION_TIME)
-            # log_event(current_case_id, "Conveyor run-after-detection finished", detected_color_text)
+            
 
             # Stop conveyor after the adjustable running time
             motor_b.stop()
             conveyor_running = False
             color_detection_enabled = False
 
-            # log_event(current_case_id, "Conveyor stopped for robot pickup", detected_color_text)
-
+      
             # Wait before robot arm starts
             wait(WAIT_BEFORE_ARM)
-            # log_event(current_case_id, "Wait before robot arm finished", detected_color_text)
+           
 
             # Run robot arm pickup program
             robot_pickup_program(current_case_id, detected, detected_color_text)
@@ -247,7 +257,7 @@ while True:
             # Do not restart conveyor automatically
             motor_b.stop()
 
-            # log_event(current_case_id, "Hub2 process finished, waiting for next Hub1 signal", detected_color_text)
+            
 
             # Reset Hub2 state
             current_case_id = None
