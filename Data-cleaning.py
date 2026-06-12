@@ -78,4 +78,4 @@ output_path = LOGS_DIR / new_filename
 
 # 5. Speichern
 df_cleaned.to_csv(output_path, index=False, sep=';', encoding='utf-8')
-print(f"Saubere Daten mit Prozesszeit gespeichert unter: '{output_path}' 🎉")
+print(f"Saubere Daten mit Prozesszeit gespeichert unter: '{output_path}' ")
