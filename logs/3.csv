@@ -1,0 +1,409 @@
+time_ms,case_id,event
+7253,0,Arrive - Start
+8779,0,Arrive - End
+8779,0,First Arm - Start 
+10284,0,First Arm - End
+10284,0,Conveyor Belt - Start
+13851,0,Conveyor Belt - End
+13852,0,Second Arm - Start BLUE
+21685,0,Second Arm - End BLUE
+29362,1,Arrive - Start
+30789,1,Arrive - End
+30789,1,First Arm - Start 
+32294,1,First Arm - End
+32294,1,Conveyor Belt - Start
+35590,1,Conveyor Belt - End
+35591,1,Second Arm - Start RED
+44265,1,Second Arm - End RED
+52097,2,Arrive - Start
+53489,2,Arrive - End
+53489,2,First Arm - Start 
+54999,2,First Arm - End
+54999,2,Conveyor Belt - Start
+60060,2,Conveyor Belt - End
+60061,2,Second Arm - Start YELLOW
+69360,2,Second Arm - End YELLOW
+79852,3,Arrive - Start
+81449,3,Arrive - End
+81449,3,First Arm - Start 
+82954,3,First Arm - End
+82954,3,Conveyor Belt - Start
+86239,3,Conveyor Belt - End
+86240,3,Second Arm - Start BLUE
+94585,3,Second Arm - End BLUE
+105015,4,Arrive - Start
+106568,4,Arrive - End
+106568,4,First Arm - Start 
+108074,4,First Arm - End
+108074,4,Conveyor Belt - Start
+111397,4,Conveyor Belt - End
+111398,4,Second Arm - Start RED
+120225,4,Second Arm - End RED
+128537,5,Arrive - Start
+129934,5,Arrive - End
+129934,5,First Arm - Start 
+131459,5,First Arm - End
+131459,5,Conveyor Belt - Start
+133536,5,Conveyor Belt - End
+133537,5,Second Arm - Start YELLOW
+143165,5,Second Arm - End YELLOW
+154988,6,Arrive - Start
+156429,6,Arrive - End
+156429,6,First Arm - Start 
+157944,6,First Arm - End
+157944,6,Conveyor Belt - Start
+161090,6,Conveyor Belt - End
+161091,6,Second Arm - Start BLUE
+169480,6,Second Arm - End BLUE
+178858,7,Arrive - Start
+180439,7,Arrive - End
+180439,7,First Arm - Start 
+181943,7,First Arm - End
+181943,7,Conveyor Belt - Start
+186357,7,Conveyor Belt - End
+186358,7,Second Arm - Start RED
+195440,7,Second Arm - End RED
+204204,8,Arrive - Start
+205614,8,Arrive - End
+205614,8,First Arm - Start 
+207149,8,First Arm - End
+207149,8,Conveyor Belt - Start
+210646,8,Conveyor Belt - End
+210647,8,Second Arm - Start YELLOW
+220080,8,Second Arm - End YELLOW
+229118,9,Arrive - Start
+230569,9,Arrive - End
+230569,9,First Arm - Start 
+232079,9,First Arm - End
+232079,9,Conveyor Belt - Start
+234300,9,Conveyor Belt - End
+234301,9,Second Arm - Start BLUE
+242394,9,Second Arm - End BLUE
+250768,10,Arrive - Start
+252174,10,Arrive - End
+252174,10,First Arm - Start 
+253679,10,First Arm - End
+253679,10,Conveyor Belt - Start
+257560,10,Conveyor Belt - End
+257561,10,Second Arm - Start RED
+266335,10,Second Arm - End RED
+275408,11,Arrive - Start
+276809,11,Arrive - End
+276809,11,First Arm - Start 
+278314,11,First Arm - End
+278314,11,Conveyor Belt - Start
+282310,11,Conveyor Belt - End
+282311,11,Second Arm - Start YELLOW
+291770,11,Second Arm - End YELLOW
+301298,12,Arrive - Start
+302684,12,Arrive - End
+302684,12,First Arm - Start 
+304214,12,First Arm - End
+304214,12,Conveyor Belt - Start
+306730,12,Conveyor Belt - End
+306731,12,Second Arm - Start BLUE
+314870,12,Second Arm - End BLUE
+323246,13,Arrive - Start
+324633,13,Arrive - End
+324633,13,First Arm - Start 
+326139,13,First Arm - End
+326139,13,Conveyor Belt - Start
+330449,13,Conveyor Belt - End
+330450,13,Second Arm - Start RED
+339204,13,Second Arm - End RED
+347261,14,Arrive - Start
+348619,14,Arrive - End
+348619,14,First Arm - Start 
+350138,14,First Arm - End
+350139,14,Conveyor Belt - Start
+354270,14,Conveyor Belt - End
+354271,14,Second Arm - Start YELLOW
+363715,14,Second Arm - End YELLOW
+372277,15,Arrive - Start
+373643,15,Arrive - End
+373644,15,First Arm - Start 
+375149,15,First Arm - End
+375149,15,Conveyor Belt - Start
+378330,15,Conveyor Belt - End
+378331,15,Second Arm - Start BLUE
+386450,15,Second Arm - End BLUE
+394881,16,Arrive - Start
+396349,16,Arrive - End
+396349,16,First Arm - Start 
+397854,16,First Arm - End
+397854,16,Conveyor Belt - Start
+400757,16,Conveyor Belt - End
+400758,16,Second Arm - Start RED
+409805,16,Second Arm - End RED
+418668,17,Arrive - Start
+420069,17,Arrive - End
+420069,17,First Arm - Start 
+421599,17,First Arm - End
+421599,17,Conveyor Belt - Start
+424640,17,Conveyor Belt - End
+424641,17,Second Arm - Start YELLOW
+434135,17,Second Arm - End YELLOW
+443586,18,Arrive - Start
+444984,18,Arrive - End
+444984,18,First Arm - Start 
+446524,18,First Arm - End
+446524,18,Conveyor Belt - Start
+448296,18,Conveyor Belt - End
+448297,18,Second Arm - Start BLUE
+456316,18,Second Arm - End BLUE
+463978,19,Arrive - Start
+465379,19,Arrive - End
+465379,19,First Arm - Start 
+466914,19,First Arm - End
+466914,19,Conveyor Belt - Start
+469439,19,Conveyor Belt - End
+469440,19,Second Arm - Start RED
+478410,19,Second Arm - End RED
+486993,20,Arrive - Start
+488369,20,Arrive - End
+488369,20,First Arm - Start 
+489874,20,First Arm - End
+489874,20,Conveyor Belt - Start
+494350,20,Conveyor Belt - End
+494351,20,Second Arm - Start YELLOW
+503860,20,Second Arm - End YELLOW
+512941,21,Arrive - Start
+514344,21,Arrive - End
+514344,21,First Arm - Start 
+515849,21,First Arm - End
+515849,21,Conveyor Belt - Start
+519330,21,Conveyor Belt - End
+519331,21,Second Arm - Start BLUE
+527375,21,Second Arm - End BLUE
+534815,22,Arrive - Start
+536204,22,Arrive - End
+536204,22,First Arm - Start 
+537709,22,First Arm - End
+537709,22,Conveyor Belt - Start
+541020,22,Conveyor Belt - End
+541021,22,Second Arm - Start RED
+549944,22,Second Arm - End RED
+557913,23,Arrive - Start
+559279,23,Arrive - End
+559279,23,First Arm - Start 
+560814,23,First Arm - End
+560814,23,Conveyor Belt - Start
+563966,23,Conveyor Belt - End
+563967,23,Second Arm - Start YELLOW
+573705,23,Second Arm - End YELLOW
+582816,24,Arrive - Start
+584314,24,Arrive - End
+584314,24,First Arm - Start 
+585819,24,First Arm - End
+585819,24,Conveyor Belt - Start
+589534,24,Conveyor Belt - End
+589535,24,Second Arm - Start BLUE
+597590,24,Second Arm - End BLUE
+605833,25,Arrive - Start
+607194,25,Arrive - End
+607194,25,First Arm - Start 
+608699,25,First Arm - End
+608699,25,Conveyor Belt - Start
+610857,25,Conveyor Belt - End
+610858,25,Second Arm - Start RED
+619795,25,Second Arm - End RED
+630550,26,Arrive - Start
+632074,26,Arrive - End
+632074,26,First Arm - Start 
+633579,26,First Arm - End
+633579,26,Conveyor Belt - Start
+637076,26,Conveyor Belt - End
+637077,26,Second Arm - Start YELLOW
+646625,26,Second Arm - End YELLOW
+656068,27,Arrive - Start
+657454,27,Arrive - End
+657454,27,First Arm - Start 
+658984,27,First Arm - End
+658984,27,Conveyor Belt - Start
+662610,27,Conveyor Belt - End
+662611,27,Second Arm - Start BLUE
+670790,27,Second Arm - End BLUE
+680678,28,Arrive - Start
+682129,28,Arrive - End
+682129,28,First Arm - Start 
+683659,28,First Arm - End
+683659,28,Conveyor Belt - Start
+687980,28,Conveyor Belt - End
+687981,28,Second Arm - Start RED
+696845,28,Second Arm - End RED
+705501,29,Arrive - Start
+706894,29,Arrive - End
+706894,29,First Arm - Start 
+708399,29,First Arm - End
+708399,29,Conveyor Belt - Start
+711266,29,Conveyor Belt - End
+711267,29,Second Arm - Start YELLOW
+720830,29,Second Arm - End YELLOW
+729797,30,Arrive - Start
+731204,30,Arrive - End
+731204,30,First Arm - Start 
+732724,30,First Arm - End
+732724,30,Conveyor Belt - Start
+736267,30,Conveyor Belt - End
+736268,30,Second Arm - Start BLUE
+744420,30,Second Arm - End BLUE
+752121,31,Arrive - Start
+753639,31,Arrive - End
+753639,31,First Arm - Start 
+755179,31,First Arm - End
+755179,31,Conveyor Belt - Start
+757720,31,Conveyor Belt - End
+757721,31,Second Arm - Start RED
+766645,31,Second Arm - End RED
+775328,32,Arrive - Start
+776774,32,Arrive - End
+776774,32,First Arm - Start 
+778279,32,First Arm - End
+778279,32,Conveyor Belt - Start
+781410,32,Conveyor Belt - End
+781411,32,Second Arm - Start YELLOW
+791210,32,Second Arm - End YELLOW
+800458,33,Arrive - Start
+801904,33,Arrive - End
+801904,33,First Arm - Start 
+803409,33,First Arm - End
+803409,33,Conveyor Belt - Start
+805427,33,Conveyor Belt - End
+805428,33,Second Arm - Start BLUE
+813590,33,Second Arm - End BLUE
+824158,34,Arrive - Start
+825609,34,Arrive - End
+825609,34,First Arm - Start 
+827139,34,First Arm - End
+827139,34,Conveyor Belt - Start
+829145,34,Conveyor Belt - End
+829146,34,Second Arm - Start RED
+838055,34,Second Arm - End RED
+846278,35,Arrive - Start
+847699,35,Arrive - End
+847699,35,First Arm - Start 
+849204,35,First Arm - End
+849204,35,Conveyor Belt - Start
+852890,35,Conveyor Belt - End
+852891,35,Second Arm - Start YELLOW
+862574,35,Second Arm - End YELLOW
+871398,36,Arrive - Start
+872739,36,Arrive - End
+872739,36,First Arm - Start 
+874249,36,First Arm - End
+874249,36,Conveyor Belt - Start
+877870,36,Conveyor Belt - End
+877871,36,Second Arm - Start BLUE
+886045,36,Second Arm - End BLUE
+893332,37,Arrive - Start
+894779,37,Arrive - End
+894779,37,First Arm - Start 
+896299,37,First Arm - End
+896299,37,Conveyor Belt - Start
+898940,37,Conveyor Belt - End
+898941,37,Second Arm - Start RED
+908085,37,Second Arm - End RED
+917197,38,Arrive - Start
+918599,38,Arrive - End
+918599,38,First Arm - Start 
+920104,38,First Arm - End
+920104,38,Conveyor Belt - Start
+922950,38,Conveyor Belt - End
+922951,38,Second Arm - Start YELLOW
+932525,38,Second Arm - End YELLOW
+941868,39,Arrive - Start
+943288,39,Arrive - End
+943289,39,First Arm - Start 
+944794,39,First Arm - End
+944794,39,Conveyor Belt - Start
+948550,39,Conveyor Belt - End
+948551,39,Second Arm - Start BLUE
+956890,39,Second Arm - End BLUE
+964688,40,Arrive - Start
+966063,40,Arrive - End
+966064,40,First Arm - Start 
+967569,40,First Arm - End
+967569,40,Conveyor Belt - Start
+970936,40,Conveyor Belt - End
+970937,40,Second Arm - Start RED
+980025,40,Second Arm - End RED
+990443,41,Arrive - Start
+991913,41,Arrive - End
+991913,41,First Arm - Start 
+993449,41,First Arm - End
+993449,41,Conveyor Belt - Start
+996849,41,Conveyor Belt - End
+996850,41,Second Arm - Start YELLOW
+1006485,41,Second Arm - End YELLOW
+1016838,42,Arrive - Start
+1018289,42,Arrive - End
+1018289,42,First Arm - Start 
+1019804,42,First Arm - End
+1019804,42,Conveyor Belt - Start
+1022848,42,Conveyor Belt - End
+1022849,42,Second Arm - Start BLUE
+1031095,42,Second Arm - End BLUE
+1038526,43,Arrive - Start
+1039924,43,Arrive - End
+1039924,43,First Arm - Start 
+1041428,43,First Arm - End
+1041429,43,Conveyor Belt - Start
+1044736,43,Conveyor Belt - End
+1044737,43,Second Arm - Start RED
+1053860,43,Second Arm - End RED
+1062088,44,Arrive - Start
+1063489,44,Arrive - End
+1063489,44,First Arm - Start 
+1065064,44,First Arm - End
+1065064,44,Conveyor Belt - Start
+1068865,44,Conveyor Belt - End
+1068866,44,Second Arm - Start YELLOW
+1078604,44,Second Arm - End YELLOW
+1088357,45,Arrive - Start
+1089739,45,Arrive - End
+1089739,45,First Arm - Start 
+1091284,45,First Arm - End
+1091284,45,Conveyor Belt - Start
+1095299,45,Conveyor Belt - End
+1095300,45,Second Arm - Start BLUE
+1103615,45,Second Arm - End BLUE
+1111917,46,Arrive - Start
+1113324,46,Arrive - End
+1113324,46,First Arm - Start 
+1114853,46,First Arm - End
+1114854,46,Conveyor Belt - Start
+1118037,46,Conveyor Belt - End
+1118038,46,Second Arm - Start RED
+1127210,46,Second Arm - End RED
+1135978,47,Arrive - Start
+1137364,47,Arrive - End
+1137364,47,First Arm - Start 
+1138869,47,First Arm - End
+1138869,47,Conveyor Belt - Start
+1142920,47,Conveyor Belt - End
+1142921,47,Second Arm - Start YELLOW
+1152754,47,Second Arm - End YELLOW
+1162078,48,Arrive - Start
+1163574,48,Arrive - End
+1163574,48,First Arm - Start 
+1165079,48,First Arm - End
+1165079,48,Conveyor Belt - Start
+1169267,48,Conveyor Belt - End
+1169268,48,Second Arm - Start BLUE
+1177710,48,Second Arm - End BLUE
+1185897,49,Arrive - Start
+1187249,49,Arrive - End
+1187249,49,First Arm - Start 
+1188754,49,First Arm - End
+1188754,49,Conveyor Belt - Start
+1192240,49,Conveyor Belt - End
+1192241,49,Second Arm - Start RED
+1201290,49,Second Arm - End RED
+1209858,50,Arrive - Start
+1211289,50,Arrive - End
+1211289,50,First Arm - Start 
+1212794,50,First Arm - End
+1212794,50,Conveyor Belt - Start
+1216220,50,Conveyor Belt - End
+1216221,50,Second Arm - Start YELLOW
+1225945,50,Second Arm - End YELLOW
