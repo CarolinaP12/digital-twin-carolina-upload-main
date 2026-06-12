@@ -22,7 +22,7 @@ except Exception as e:
     print(f"\n❌ FEHLER bei der Dateisuche: {e}")
     exit()
 
-# CSV extrem robust einlesen
+# CSV einlesen
 try:
     with open(file_path, mode='r', encoding='utf-8', errors='replace') as f:
         df = pd.read_csv(f, sep=',') # Hinweis: run_all.sh nutzt standardmäßig Kommas (,) beim Header!
