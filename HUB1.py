@@ -69,11 +69,11 @@ def robot_arm_program(case_id, detected_color):
 
     Grabber.run_until_stalled(-100, then=Stop.HOLD, duty_limit=70)
     log_event(case_id, "Arrive - End")
-    log_event(case_id, "Brick grabbed by first arm - Start ")
+    log_event(case_id, "First Arm - Start ")
 
     arm.run_target(100, 145, then=Stop.HOLD, wait=True)
-    log_event(case_id, "Brick grabbed by first arm - End")
-    log_event(case_id, "Conveyer Belt - Start")
+    log_event(case_id, "First Arm - End")
+    log_event(case_id, "Conveyor Belt - Start")
 
     wait(500)
 

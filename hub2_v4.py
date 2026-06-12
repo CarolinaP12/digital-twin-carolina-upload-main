@@ -105,9 +105,9 @@ def log_event(case_id, event):
 
     """
 
-    
 
     print(f"{watch.time()},{case_id},{event}")
+
 
 
 def wait_until_color_leaves(max_wait=3000):
@@ -136,28 +136,28 @@ def robot_pickup_program(case_id, detected_color, detected_color_text):
 
     # Grab brick
     GRAP_MOTOR.run_until_stalled(100, then=Stop.HOLD, duty_limit=80)
-    # log_event(case_id, "Brick grabbed by robot arm", detected_color_text)
+   
 
     # Move arm up
     ARM_MOTOR.run_target(50, -50, wait=True)
-    # log_event(case_id, "Arm moved up", detected_color_text)
+   
     wait(1000)
 
     # Rotate arm to color specific release position
     SPIN_MOTOR.run_target(50, release_position, wait=True)
-    # log_event(case_id, "Arm rotated to release position", detected_color_text)
+    
     ARM_MOTOR.run_target(50, -35, wait=True)
 
 
     # Release brick
     GRAP_MOTOR.run_target(100, 0, wait=True)
-    log_event(case_id, "Second Arm - End_", color_to_text(detected_color))
+    log_event(current_case_id,f"Second Arm - End {detected_color_text}")
 
     wait(1000)
 
     # Rotate back to 35
     SPIN_MOTOR.run_target(50, -8, wait=True)
-    # log_event(case_id, "Arm rotated back", detected_color_text)
+    
 
     wait(200)
 
@@ -205,7 +205,7 @@ while True:
 
         hub.light.on(Color.GREEN)
 
-        # log_event(current_case_id, "Conveyor started")
+        
 
 
     # Enable color detection after conveyor has moved for a short time
@@ -226,7 +226,7 @@ while True:
             detected_color_text = color_to_text(detected)
 
             log_event(current_case_id, "Conveyor Belt - End")
-            log_event(current_case_id, "Second Arm - Start", detected_color_text)
+            log_event(current_case_id, f"Second Arm - Start {detected_color_text}")
 
 
             # Conveyor continues running for an adjustable time after detection
